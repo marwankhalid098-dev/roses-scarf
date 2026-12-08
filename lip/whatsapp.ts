@@ -1,5 +1,5 @@
 // Placeholder number — replace with the real WhatsApp business number (international format, no "+")
-export const WHATSAPP_NUMBER = "249900000000";
+export const WHATSAPP_NUMBER = "+2491067890368";
 
 export type OrderLine = {
   name: string;
