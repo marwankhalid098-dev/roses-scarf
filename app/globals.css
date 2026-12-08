@@ -4,8 +4,8 @@
   --color-cream: #fdfbf7;
   --color-blush: #f7eeee;
   --color-sand: #f1e8dc;
-  --color-rose: #4A0E2E; 
-  --color-rose-dark: #3A0A22; 
+  --color-rose: #4A0E2E;
+  --color-rose-dark: #3A0A22;
   --color-gold: #d4af37;
   --color-charcoal: #1a1a1a;
   --color-body: #4a4a4a;
@@ -125,3 +125,4 @@ h4 {
 .marquee-paused:hover .animate-marquee {
   animation-play-state: paused;
 }
+
