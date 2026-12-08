@@ -19,10 +19,13 @@
     "incremental": true,
     "baseUrl": ".",
     "paths": {
-      "@/*": [
-        "./*"
-      ]
-    },
+  "@/*": [
+    "./*"
+  ],
+  "@lib/*": [
+    "./*"
+  ]
+},
     "plugins": [
       {
         "name": "next"
